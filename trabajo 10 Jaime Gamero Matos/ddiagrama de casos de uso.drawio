@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagrama de Casos de Uso" id="LWnI4mZNH1GabEBdXRi_">
+    <mxGraphModel dx="1637" dy="862" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#B0B0B0,#4272A4)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-1" parent="1" style="shape=rectangle;whiteSpace=wrap;fillColor=none;strokeColor=#BAC8D3;fontStyle=1;verticalAlign=top;spacingTop=4;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Sistema de Gestión de Tienda de Ropa y Complementos" vertex="1">
+          <mxGeometry height="680" width="680" x="480" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-2" parent="1" style="shape=mxgraph.flowchart.actor;fillColor=#09555B;strokeColor=#BAC8D3;fontSize=13;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Propietario" vertex="1">
+          <mxGeometry height="70" width="50" x="310" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-3" parent="1" style="shape=mxgraph.flowchart.actor;fillColor=#09555B;strokeColor=#BAC8D3;fontSize=13;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Dependiente" vertex="1">
+          <mxGeometry height="70" width="50" x="1260" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-4" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#09555B;strokeColor=#BAC8D3;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Gestionar artículos" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-5" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#09555B;strokeColor=#BAC8D3;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Gestionar clientes" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-6" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#09555B;strokeColor=#BAC8D3;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Artículos bajo stock mínimo" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-7" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#09555B;strokeColor=#BAC8D3;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Listar ventas de un cliente" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-8" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#09555B;strokeColor=#BAC8D3;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Resumen de artículos vendidos" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-9" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#09555B;strokeColor=#BAC8D3;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Clientes con ventas &lt; 1000€" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-10" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#09555B;strokeColor=#BAC8D3;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Tasación del almacén" vertex="1">
+          <mxGeometry height="60" width="200" x="530" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-11" parent="1" style="ellipse;whiteSpace=wrap;fillColor=#09555B;strokeColor=#BAC8D3;labelBackgroundColor=none;fontColor=#EEEEEE;" value="Anotar venta" vertex="1">
+          <mxGeometry height="60" width="200" x="920" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-12" edge="1" parent="1" source="zWEvJXdVI9Pz3eys-QbZ-2" style="edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=none;strokeColor=#0B4D6A;fontColor=default;" target="zWEvJXdVI9Pz3eys-QbZ-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-13" edge="1" parent="1" source="zWEvJXdVI9Pz3eys-QbZ-2" style="edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=none;strokeColor=#0B4D6A;fontColor=default;" target="zWEvJXdVI9Pz3eys-QbZ-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-14" edge="1" parent="1" source="zWEvJXdVI9Pz3eys-QbZ-2" style="edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=none;strokeColor=#0B4D6A;fontColor=default;" target="zWEvJXdVI9Pz3eys-QbZ-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-15" edge="1" parent="1" source="zWEvJXdVI9Pz3eys-QbZ-2" style="edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=none;strokeColor=#0B4D6A;fontColor=default;" target="zWEvJXdVI9Pz3eys-QbZ-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-16" edge="1" parent="1" source="zWEvJXdVI9Pz3eys-QbZ-2" style="edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=none;strokeColor=#0B4D6A;fontColor=default;" target="zWEvJXdVI9Pz3eys-QbZ-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-17" edge="1" parent="1" source="zWEvJXdVI9Pz3eys-QbZ-2" style="edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=none;strokeColor=#0B4D6A;fontColor=default;" target="zWEvJXdVI9Pz3eys-QbZ-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-18" edge="1" parent="1" source="zWEvJXdVI9Pz3eys-QbZ-2" style="edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=none;strokeColor=#0B4D6A;fontColor=default;" target="zWEvJXdVI9Pz3eys-QbZ-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zWEvJXdVI9Pz3eys-QbZ-19" edge="1" parent="1" source="zWEvJXdVI9Pz3eys-QbZ-3" style="edgeStyle=orthogonalEdgeStyle;labelBackgroundColor=none;strokeColor=#0B4D6A;fontColor=default;" target="zWEvJXdVI9Pz3eys-QbZ-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

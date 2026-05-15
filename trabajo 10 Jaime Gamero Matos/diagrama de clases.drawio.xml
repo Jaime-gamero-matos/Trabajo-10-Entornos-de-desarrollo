@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="Eac_p1ix2gYLBqhLKfgl">
+    <mxGraphModel dx="1357" dy="714" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="light-dark(#FFFFFF,#E6E6E6)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="10" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;fillColor=#09555B;strokeColor=#BAC8D3;strokeWidth=2;rounded=1;labelBackgroundColor=none;fontColor=#EEEEEE;" value="ARTICULO" vertex="1">
+          <mxGeometry height="190" width="220" x="60" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;rounded=1;labelBackgroundColor=none;" value="- idArticulo: int&#xa;- nombre: String&#xa;- unidadesStock: int&#xa;- stockMinimo: int&#xa;- precioNeto: double&#xa;- PVP: double" vertex="1">
+          <mxGeometry height="110" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;fontStyle=2;rounded=1;labelBackgroundColor=none;" value="+ tieneStockBajo(): boolean&#xa;+ getPrecioNeto(): double" vertex="1">
+          <mxGeometry height="54" width="220" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;fillColor=#09555B;strokeColor=#BAC8D3;strokeWidth=2;rounded=1;labelBackgroundColor=none;fontColor=#EEEEEE;" value="CLIENTE" vertex="1">
+          <mxGeometry height="190" width="220" x="800" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;rounded=1;labelBackgroundColor=none;" value="- nif: String&#xa;- nombre: String&#xa;- direccion: String" vertex="1">
+          <mxGeometry height="80" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="20" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;fontStyle=2;rounded=1;labelBackgroundColor=none;" value="+ getVentas(): Lista Ventas&#xa;+ addVenta(v: Venta): void" vertex="1">
+          <mxGeometry height="60" width="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="30" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;fillColor=#09555B;strokeColor=#BAC8D3;strokeWidth=2;rounded=1;labelBackgroundColor=none;fontColor=#EEEEEE;" value="VENTA" vertex="1">
+          <mxGeometry height="190" width="220" x="430" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="31" parent="30" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;rounded=1;labelBackgroundColor=none;" value="- idVenta: int&#xa;- fecha: String&#xa;- importeTotal: double" vertex="1">
+          <mxGeometry height="60" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="32" parent="30" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;fontStyle=2;rounded=1;labelBackgroundColor=none;" value="+ addLinea(l: Linea): void&#xa;+ getImporteTotal(): double" vertex="1">
+          <mxGeometry height="80" width="220" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="40" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;fillColor=#09555B;strokeColor=#BAC8D3;strokeWidth=2;rounded=1;labelBackgroundColor=none;fontColor=#EEEEEE;" value="LINEAVENTA" vertex="1">
+          <mxGeometry height="140" width="220" x="430" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="41" parent="40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;rounded=1;labelBackgroundColor=none;" value="- cantidad: int&#xa;- precioUnitario: double" vertex="1">
+          <mxGeometry height="50" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="42" parent="40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;fontStyle=2;rounded=1;labelBackgroundColor=none;" value="+ getSubtotal(): double" vertex="1">
+          <mxGeometry height="60" width="220" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="50" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;startSize=26;fillColor=#09555B;strokeColor=#BAC8D3;strokeWidth=3;rounded=1;labelBackgroundColor=none;fontColor=#EEEEEE;" value="TIENDA (SISTEMA)" vertex="1">
+          <mxGeometry height="130" width="220" x="430" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="51" parent="50" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;rounded=1;labelBackgroundColor=none;" value="- articulos: Lista Articulos&#xa;- clientes: Lista Clientes" vertex="1">
+          <mxGeometry height="44" width="220" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="52" parent="50" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;fontColor=#EEEEEE;fontStyle=2;rounded=1;labelBackgroundColor=none;" value="+ tasacionAlmacen(): void&#xa;+ resumenVentas(): void" vertex="1">
+          <mxGeometry height="50" width="220" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="R1" edge="1" parent="1" source="50" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#0B4D6A;strokeWidth=2;endArrow=none;fontStyle=1;labelBackgroundColor=none;fontColor=default;" target="10" value="1          *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R2" edge="1" parent="1" source="50" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#0B4D6A;strokeWidth=2;endArrow=none;fontStyle=1;labelBackgroundColor=none;fontColor=default;" target="20" value="1          *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R3" edge="1" parent="1" source="20" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#0B4D6A;strokeWidth=2;endArrow=none;fontStyle=1;labelBackgroundColor=none;fontColor=default;" target="30" value="1          *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R4" edge="1" parent="1" source="30" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#0B4D6A;strokeWidth=2;endArrow=none;fontStyle=1;labelBackgroundColor=none;fontColor=default;" target="40" value="1          *">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R5" edge="1" parent="1" source="40" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#0B4D6A;strokeWidth=2;endArrow=none;fontStyle=1;labelBackgroundColor=none;fontColor=default;" target="10" value="* 1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

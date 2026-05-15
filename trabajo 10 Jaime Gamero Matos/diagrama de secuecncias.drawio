@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="2Mp4CmnbuSB1M8IhBMbQ">
+    <mxGraphModel dx="1130" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="light-dark(#FFFFFF,#999999)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#09555B;strokeColor=#BAC8D3;strokeWidth=3;fontStyle=1;labelBackgroundColor=none;fontColor=#EEEEEE;" value="PROPIETARIO" vertex="1">
+          <mxGeometry height="400" width="100" x="80" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#09555B;strokeColor=#BAC8D3;strokeWidth=3;fontStyle=1;labelBackgroundColor=none;fontColor=#EEEEEE;" value="SISTEMA" vertex="1">
+          <mxGeometry height="400" width="100" x="340" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#09555B;strokeColor=#BAC8D3;strokeWidth=3;fontStyle=1;labelBackgroundColor=none;fontColor=#EEEEEE;" value="CLIENTE" vertex="1">
+          <mxGeometry height="400" width="100" x="600" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="L4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#09555B;strokeColor=#BAC8D3;strokeWidth=3;fontStyle=1;labelBackgroundColor=none;fontColor=#EEEEEE;" value="VENTA" vertex="1">
+          <mxGeometry height="400" width="100" x="840" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="M1" edge="1" parent="1" style="verticalAlign=bottom;endArrow=block;strokeColor=#0B4D6A;strokeWidth=2;fontColor=default;fontStyle=1;labelBackgroundColor=none;" value="1. listadoVentas(nif)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="100" as="sourcePoint" />
+            <mxPoint x="390" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M2" edge="1" parent="1" style="verticalAlign=bottom;endArrow=block;strokeColor=#0B4D6A;strokeWidth=2;fontColor=default;fontStyle=1;labelBackgroundColor=none;" value="2. buscarCliente(nif)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="140" as="sourcePoint" />
+            <mxPoint x="650" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M3" edge="1" parent="1" style="verticalAlign=bottom;endArrow=block;strokeColor=#0B4D6A;strokeWidth=2;fontColor=default;fontStyle=1;labelBackgroundColor=none;" value="3. getVentas()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="180" as="sourcePoint" />
+            <mxPoint x="650" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M4" edge="1" parent="1" style="verticalAlign=bottom;endArrow=open;dashed=1;strokeColor=#0B4D6A;strokeWidth=2;fontColor=default;labelBackgroundColor=none;" value="Lista de Ventas">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="220" as="sourcePoint" />
+            <mxPoint x="390" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M5" edge="1" parent="1" style="verticalAlign=bottom;endArrow=block;strokeColor=#0B4D6A;strokeWidth=2;fontColor=default;fontStyle=1;labelBackgroundColor=none;" value="4. getImporteTotal()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="270" as="sourcePoint" />
+            <mxPoint x="890" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M6" edge="1" parent="1" style="verticalAlign=bottom;endArrow=open;dashed=1;strokeColor=#0B4D6A;strokeWidth=2;fontColor=default;labelBackgroundColor=none;" value="importe">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="890" y="310" as="sourcePoint" />
+            <mxPoint x="390" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="M7" edge="1" parent="1" style="verticalAlign=bottom;endArrow=open;dashed=1;strokeColor=#0B4D6A;strokeWidth=2;fontColor=default;fontStyle=1;labelBackgroundColor=none;" value="5. mostrarResultado()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="390" y="360" as="sourcePoint" />
+            <mxPoint x="130" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
